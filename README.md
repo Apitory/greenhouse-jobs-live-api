@@ -59,3 +59,13 @@ Pay per result: **$3.00 per 1,000 jobs** ($0.003 per record), plus a minimal Act
 **[Greenhouse Jobs — Live API — Apify Store](https://apify.com/apitory/greenhouse-jobs-live-api)**
 
 Support: apitoryhq@gmail.com.
+
+---
+
+## More from Apitory
+
+Same family, different cut:
+
+- [Career Site Jobs — Live ATS API](https://github.com/Apitory/career-site-jobs-live) — run it on Apify: https://apify.com/apitory/career-site-jobs-live
+
+Full catalogue: https://apitory.com · All Actors: https://apify.com/apitory · All projects: https://github.com/Apitory
